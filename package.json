@@ -1,0 +1,10 @@
+{
+  "name": "zoeftube-tv",
+  "appName": "ZoefTube",
+  "version": "0.1.0",
+  "description": "YouTube, snel en zonder advertenties",
+  "packageType": "mods",
+  "websiteURL": "https://www.youtube.com/tv",
+  "main": "tv.js",
+  "keys": ["MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaFastForward", "MediaRewind", "MediaTrackNext", "MediaTrackPrevious"]
+}
